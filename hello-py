@@ -1,0 +1,17 @@
+print("Mera pehla GitHub upload")
+print("Main taiseen hoo, aur mai Software Developer ban rahi hu")
+
+#Simple introduction 
+name = "Taiseen"
+education = "MSc Geography"
+goal = "Software Developer"
+
+print("""my name is taiseen,
+      msc geography student
+      software developer """)
+
+#Simple calculation
+a = 10
+b = 5
+sum(res) = a+b
+print = ("(a) + (b) = sum(res)")
